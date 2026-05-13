@@ -27,7 +27,7 @@ export default function UseEffectDemo() {
     window.addEventListener('resize', handler)
     return () => window.removeEventListener('resize', handler)
   }, [])
-
+ //iknow you have to read this shitl lol ;D
   return (
     <main className="max-w-2xl mx-auto p-8 space-y-6">
       <h1 className="text-3xl font-semibold">useEffect demo</h1>
